@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "kavoys-core"
+version = "0.1.0"
+description = "Local audio analysis and experimental noise suppression"
+readme = "README.md"
+maintainers = [{name = "kamerozdemirs"}]
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+[project.optional-dependencies]
+live = ["sounddevice>=0.4.6"]
+[project.scripts]
+kavoys = "kavoys.cli:main"
+[tool.setuptools.packages.find]
+include = ["kavoys*"]
