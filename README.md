@@ -1,4 +1,5 @@
 # Kavoys Core
+[![Tests](https://github.com/kamerozdemirs/kavoys-core/actions/workflows/tests.yml/badge.svg)](https://github.com/kamerozdemirs/kavoys-core/actions/workflows/tests.yml)
 
 A Python project for experimenting with audio processing and noise reduction locally. The initial goal is to build a simple digital signal processing baseline before exploring neural speech enhancement.
 
